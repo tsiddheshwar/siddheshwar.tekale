@@ -1,0 +1,19 @@
+<header class="section hero">
+  <h1>{{ personalInfo().fullName }}</h1>
+  <p class="hero-title">{{ personalInfo().title }}</p>
+  <ul class="contact-row">
+    <li>{{ personalInfo().contact.mobile }}</li>
+    <li>{{ personalInfo().contact.email }}</li>
+    <li>{{ personalInfo().contact.address }}</li>
+    <li>
+      <a [href]="personalInfo().contact.linkedin" target="_blank" rel="noopener">
+        LinkedIn
+      </a>
+    </li>
+    <li>
+      <a [href]="personalInfo().contact.portfolio" target="_blank" rel="noopener">
+        Portfolio
+      </a>
+    </li>
+  </ul>
+</header>

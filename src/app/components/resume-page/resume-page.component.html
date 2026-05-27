@@ -1,0 +1,22 @@
+<article class="resume-page" id="resume-page">
+  <app-resume-header [personalInfo]="data().personalInfo" />
+
+  <app-professional-summary [summary]="data().professionalSummary" />
+
+  <app-technical-skills [sections]="technicalSkillSections()" />
+
+  <app-professional-experience [experiences]="data().professionalExperience" />
+
+  <app-notable-projects [projects]="data().notableProjects" />
+
+  <app-education-highlights
+    [education]="data().education"
+    [awards]="data().awards"
+    [certifications]="data().certifications"
+    [publications]="data().publications"
+  />
+
+  @if (mode() === 'cv') {
+    <app-currently-exploring [items]="data().currentlyExploring" />
+  }
+</article>

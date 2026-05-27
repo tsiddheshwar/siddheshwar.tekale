@@ -1,0 +1,47 @@
+<section class="section" [class.split]="hasHighlights()">
+  <div>
+    <h2>Education</h2>
+    @for (edu of education(); track edu.degree + edu.yearOfGraduation) {
+      <article class="entry no-break">
+        <h3>{{ edu.degree }}</h3>
+        <p>{{ edu.university }}</p>
+        <p>{{ edu.institution }}</p>
+        <p>{{ edu.yearOfGraduation }} | CGPA: {{ edu.cgpa }}</p>
+      </article>
+    }
+  </div>
+
+  @if (hasHighlights()) {
+    <div>
+      @if (awards().length) {
+        <h2>Awards</h2>
+        <ul>
+          @for (award of awards(); track $index) {
+            <li><strong>{{ award.title }}</strong> ({{ award.date }}) - {{ award.description }}</li>
+          }
+        </ul>
+      }
+
+      @if (certifications().length) {
+        <h2>Certifications</h2>
+        <ul>
+          @for (cert of certifications(); track $index) {
+            <li><strong>{{ cert.title }}</strong> ({{ cert.date }})</li>
+          }
+        </ul>
+      }
+
+      @if (publications().length) {
+        <h2>Publications</h2>
+        <ul>
+          @for (publication of publications(); track publication.title) {
+            <li>
+              <strong>{{ publication.title }}</strong>
+              - {{ publication.journal }}, Vol {{ publication.volume }}, Issue {{ publication.issue }}, {{ publication.year }}, DOI: {{ publication.doi }}
+            </li>
+          }
+        </ul>
+      }
+    </div>
+  }
+</section>

@@ -1,0 +1,17 @@
+<section class="section">
+  <h2>Professional Experience</h2>
+  @for (exp of experiences(); track exp.position + exp.startDate) {
+    <article class="entry no-break">
+      <div class="entry-head">
+        <h3>{{ exp.position }}</h3>
+        <p>{{ exp.startDate }} - {{ exp.endDate }}</p>
+      </div>
+      <p class="entry-subhead">{{ exp.company }} | {{ exp.location }}</p>
+      <ul>
+        @for (point of exp.highlights; track point) {
+          <li>{{ point }}</li>
+        }
+      </ul>
+    </article>
+  }
+</section>

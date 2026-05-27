@@ -1,0 +1,305 @@
+{
+  "personalInfo": {
+    "fullName": "Siddheshwar Sunil Tekale",
+    "title": "Senior Software Engineer | Full Stack & AI-Integrated Development",
+    "contact": {
+      "mobile": "+91 8484089662",
+      "email": "tsiddheshwar@gmail.com",
+      "address": "Pune, India",
+      "linkedin": "https://www.linkedin.com/in/tsiddheshwar",
+      "portfolio": "https://tsiddheshwar.github.io"
+    }
+  },
+  "professionalSummary": "Software Engineer with 6+ years of experience in web development, specializing in Angular and modern frontend frameworks. Skilled in building scalable applications and integrating AI-powered solutions. Passionate about solving complex problems, rapidly adopting new technologies, and collaborating across teams. Focused on delivering high-impact software ecosystems by bridging complex AI technologies with optimized full-stack architectures.",
+  "viewConfig": {
+    "resumeMode": {
+      "experienceCount": 3,
+      "highlightsPerExperience": 4,
+      "projectsCount": 3,
+      "impactPointsPerProject": 2,
+      "contributionPointsPerProject": 2,
+      "certificationsCount": 2,
+      "includeAwards": false,
+      "includePublications": false,
+      "includeCurrentlyExploring": false,
+      "includeProjectProblemSolution": false
+    }
+  },
+  "technicalSkills": {
+    "Frontend Development": {
+      "Frameworks & Libraries": "Angular 18, React.js, RxJS, NgRx, D3.js",
+      "Languages & Markup": "TypeScript, JavaScript (ES6+), HTML5, JSON, XML, SVG",
+      "Styling": "SCSS, CSS3, Bootstrap 5, Tailwind CSS",
+      "Architectural Patterns": "Micro-Frontend (Module Federation), SPA",
+      "Additional": "Ajax, SPFx, Web Parts"
+    },
+    "Backend Development": {
+      "Frameworks & Platforms": "Node.js, Python (FastAPI, Flask), Express.js",
+      "API & Communication": "RESTful APIs, GraphQL (basics), WebSockets",
+      "Containerization": "Docker, Docker Compose"
+    },
+    "SharePoint & SPFx": {
+      "Framework & Platforms": "SharePoint Framework (SPFx), SharePoint Online, PnP JS",
+      "Web Parts": "React-based Web Parts, SharePoint REST APIs",
+      "Integration": "MS Graph API integration, SharePoint-hosted app deployment"
+    },
+    "AI / ML Integration": {
+      "Services": "Azure OpenAI, Azure Document Intelligence, Prompt Engineering",
+      "Technologies": "Semantic Search, Vector Databases, LangChain (basics)",
+      "Tools": "GitHub Copilot, Microsoft 365 Copilot"
+    },
+    "Cloud & DevOps": {
+      "Cloud Platform": "Microsoft Azure (App Service, Azure Functions, AI Services, Blob Storage, Container Registry, AKS)",
+      "Orchestration": "Docker, Kubernetes (K8s) - Pod management, Deployments, Services, Ingress",
+      "CI/CD": "Azure DevOps Pipelines, GitHub Actions - Multi-stage builds, Blue-green deployments, Rollback strategies",
+      "Infrastructure": "ARM templates, Azure Monitor, Application Insights"
+    },
+    "Testing & Quality Assurance": {
+      "Unit Testing": "Jasmine, Karma, Jest, TDD",
+      "E2E Testing": "Cypress (basics)",
+      "Load Testing": "Apache JMeter"
+    },
+    "Databases": {
+      "NoSQL": "MongoDB, CosmosDB",
+      "SQL": "PostgreSQL, SQL Server",
+      "Vector Databases": "Azure AI Search, Pinecone"
+    },
+    "Tools & Platforms": {
+      "Source Control": "Git, GitHub",
+      "Project Management": "Azure DevOps Services (VSTS/TFS), GitHub",
+      "API & Testing": "Postman, REST Client, Swagger",
+      "Productivity": "Microsoft Office 365, SharePoint",
+      "AI Coding": "GitHub Copilot, ChatGPT"
+    },
+    "Core Knowledge & Practices": {
+      "Software Design": "OOP, Data Structures, Design Patterns, Microservices, API-First Design",
+      "Development Practices": "SDLC, Agile/Scrum, SAFe, TDD, CI/CD",
+      "Project Management": "Sprint Planning, Backlog Grooming, Story Pointing, Velocity Tracking",
+      "Architecture": "Component-Based, Event-Driven, Performance Optimization, Scalability Planning",
+      "Documentation": "Technical Documentation, ADRs (Architecture Decision Records), Code Reviews"
+    }
+  },
+  "professionalExperience": [
+    {
+      "position": "Senior Engineer I – Software Development",
+      "company": "Emerson Electric Co.",
+      "location": "Pune, India",
+      "startDate": "December 2025",
+      "endDate": "Present",
+      "highlights": [
+        "Own the full software delivery lifecycle for multiple product streams: problem identification → solution design → prototyping → sprint-based iterative development → CI/CD deployment → production monitoring → optimization and upgrades",
+        "Design and maintain CI/CD pipelines on Azure DevOps with Docker containerization, multi-stage builds, environment-specific configurations (Dev/Staging/Prod), and automated rollback strategies—enabling zero-downtime releases",
+        "Lead sprint ceremonies as a senior contributor: participate in PI Planning, facilitate backlog grooming and story-pointing sessions, and ensure sprint goals align with product roadmap milestones",
+        "Evaluate and prototype emerging AI/ML technologies (Azure OpenAI, Document Intelligence, Semantic Search) through timeboxed POCs; present findings and build-vs-buy recommendations to stakeholders",
+        "Architect scalable enterprise web applications (Angular 18, React.js, microservices) with explicit attention to performance budgets, observability, and long-term maintainability",
+        "Act as the technical bridge between business stakeholders and engineering teams: translate ambiguous requirements into system design documents, API contracts, and sprint-ready user stories",
+        "Define and enforce engineering standards via code reviews, design reviews, and ADRs; mentor junior engineers on solution thinking, not just syntax"
+      ]
+    },
+    {
+      "position": "Engineer II – Software Development",
+      "company": "Emerson Electric Co.",
+      "location": "Pune, India",
+      "startDate": "April 2023",
+      "endDate": "December 2025",
+      "highlights": [
+        "Analyzed complex operational problems across manufacturing, safety, and order management domains; independently designed and built AI-powered software solutions integrating Python FastAPI backends with Angular/React frontends and Azure cloud services",
+        "Order Engineer AI Assistant: Built and deployed an intelligent chatbot with OKTA OAuth 2.0 authorization, semantic search, multi-database integration, and side-by-side order comparison - Reduced hold resolution time by 50% and cut manual intervention by 60%",
+        "RFQ Summary AI Assistant: Developed using Azure Document Intelligence to automate extraction of scanned/handwritten documents - Cut processing time by 40%",
+        "iJSA Predictive Safety Dashboard: Created using React/SPFx, integrating real-time incident data with D3.js world map visualizations on Azure - Empowered safety teams with proactive, data-driven decision-making",
+        "GenAI Aided DD Source Code Generation: Developed a GenAI-powered application generating DD source code from FDS documents with 80% accuracy, saving 70% manual effort - Won 1st Prize at Emerson Tech Day 2025",
+        "Designed and maintained Azure DevOps CI/CD pipelines with Docker; managed multi-environment deployments and implemented automated testing gates",
+        "Performed load and stress testing with Apache JMeter to establish API concurrency baselines and validate application resilience under peak load",
+        "Wrote and maintained unit tests (Jasmine/Karma) using TDD practices; drove test coverage across critical modules",
+        "Actively participated in SAFe Agile ceremonies and consistently delivered sprint commitments while managing scope trade-offs"
+      ]
+    },
+    {
+      "position": "Technology Analyst",
+      "company": "Infosys Ltd.",
+      "location": "Pune, India",
+      "startDate": "October 2021",
+      "endDate": "April 2023",
+      "highlights": [
+        "Stepped up as acting Tech Lead for offshore team: ran daily stand-ups, sprint planning, and backlog grooming sessions; allocated tasks, tracked velocity, and reported sprint health",
+        "Contributed to PI Planning activities under SAFe Agile framework: broke down program increments into sprint-level user stories, estimated effort, and identified cross-team dependencies",
+        "Owned end-to-end feature delivery on Boeing Toolbox Horizon: designed technical artifacts, developed features, conducted code reviews, approved PRs, and managed deployments",
+        "Diagnosed and resolved high-priority production incidents on Emerson Plantweb Advisor; documented root cause analyses and implemented preventive measures",
+        "Award: Insta Award (September 2021) – Recognized for strong technical acumen, independently completing complex tasks, and active team participation"
+      ]
+    },
+    {
+      "position": "Systems Engineer",
+      "company": "Infosys Ltd.",
+      "location": "Pune, India",
+      "startDate": "March 2020",
+      "endDate": "October 2021",
+      "highlights": [
+        "Contributed to feature development, bug resolution, and customer-specific user stories on the Boeing Toolbox Horizon project (Angular 12, Java, GIT, VSTS)",
+        "Wrote Jasmine/Karma unit tests to enforce TDD standards across modules",
+        "Collaborated in Agile/Scrum ceremonies; worked across cross-functional teams to deliver sprint goals",
+        "Certifications Completed: Infosys Global Agile Developer Certification, Infosys Certified Front-End Web Developer-101"
+      ]
+    },
+    {
+      "position": "Systems Engineer Trainee",
+      "company": "Infosys Ltd.",
+      "location": "Mysore, India",
+      "startDate": "October 2019",
+      "endDate": "February 2020",
+      "highlights": [
+        "Completed Infosys Foundation Training in Python, SQL, and DBMS; trained in MERN full-stack development",
+        "Ranked as Higher Performer in training cohort at Infosys Training Centre, Mysore",
+        "Certification: Infosys Certified React Professional (February 2020)"
+      ]
+    }
+  ],
+  "notableProjects": [
+    {
+      "id": 1,
+      "title": "GenAI Aided DD Source Code Generation",
+      "technologies": "Angular 18, Python, FastAPI, Azure OpenAI, SCSS, Bootstrap 5, Docker, Azure DevOps, Microservices, TDD",
+      "problem": "Writing Device Description source code for instrumentation hardware was entirely manual, highly specialized, requiring deep domain expertise—slow and resource-intensive.",
+      "solution": "Conceived, designed, and built a GenAI-powered application that automatically generates DD source code from uploaded FDS documents, backed by Azure OpenAI and deployed on Azure using a microservice architecture with full CI/CD.",
+      "impact": [
+        "80% generation accuracy achieved",
+        "70% reduction in manual effort",
+        "Won 1st Prize at Emerson Tech Day 2025"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Order Engineer AI Assistant",
+      "technologies": "Angular 18, Python, FastAPI, Node.js, Azure OpenAI, Vector DB, OKTA, SCSS, Bootstrap 5, Docker",
+      "problem": "Order holds caused costly delays with engineers spending hours manually hunting through disconnected databases to find resolution patterns.",
+      "solution": "Designed and built a full AI-powered web assistant featuring semantic search across distributed vector databases, inbuilt AI chatbot, order viewer and side-by-side comparison tool, and OKTA OAuth 2.0 enterprise authentication.",
+      "impact": [
+        "Reduced hold resolution time by 50%",
+        "Cut manual effort and intervention by 60%"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "iJSA Predictive Safety Analysis Dashboard",
+      "technologies": "React.ts, SPFx, D3.js, SharePoint, Python, FastAPI, Azure, Bootstrap 5",
+      "problem": "Safety engineers lacked a unified, data-driven tool to track Job Safety Analyses (JSAs) and proactively prevent workplace incidents across global sites.",
+      "solution": "Designed and built a full predictive safety platform featuring AI-backed incident prediction, real-time multi-site data integration, and interactive D3.js world map dashboard, hosted on SharePoint and Azure.",
+      "impact": [
+        "Empowered safety teams with proactive, data-driven decision-making instead of reactive incident response"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "RFQ Summary AI Assistant",
+      "technologies": "React.ts, Python, FastAPI, Azure Document Intelligence, Tailwind CSS, Docker, Node.js",
+      "problem": "Gathering client requirements from scanned or handwritten RFQ documents was a slow, fully manual process prone to errors.",
+      "solution": "Designed and built an end-to-end AI pipeline using Azure Document Intelligence to automatically extract, interpret, and summarize client requirement documents into structured quotations.",
+      "impact": [
+        "Eliminated the manual extraction bottleneck, reducing end-to-end RFQ processing time by 40%"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Boeing Toolbox Horizon",
+      "client": "The Boeing Company",
+      "organization": "Infosys",
+      "duration": "2020 – 2023",
+      "technologies": "Angular 12, Java, HTML5, CSS3, GIT, Azure DevOps (VSTS), Jasmine, Karma",
+      "description": "Mission-critical aerospace maintenance platform used globally by service engineers and pilots for aircraft fault diagnosis, repair, and documentation.",
+      "contributions": [
+        "Feature development and defect resolution",
+        "Delivered features in online, offline, and printable form",
+        "Cross-platform compatibility (desktop, laptop, tablet devices)"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Plantweb Advisor – Mismeasurement Module",
+      "client": "Emerson Electric Co.",
+      "technologies": "Angular 12, AmCharts 3, Micro-Frontend, SVG, XML, TFS, Jasmine, Karma",
+      "description": "Developed and maintained the mismeasurement web module for Emerson's remote oil & gas monitoring platform, used by clients including Total Energies and Baltic Exchange."
+    },
+    {
+      "id": 7,
+      "title": "PISx – Load Testing & Performance Analysis",
+      "client": "Emerson Electric Co.",
+      "technologies": "Apache JMeter, Agile, Scrum, Load Testing",
+      "description": "Web application for fetching product description data (supplier, usage, drawings, etc.) from all global servers of Emerson and displaying to users.",
+      "contribution": "Performed comprehensive load testing using Apache JMeter to determine the number of concurrent users the application and APIs can handle, establishing performance baselines."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (IT)",
+      "university": "Savitribai Phule Pune University, Pune",
+      "institution": "Vidya Pratisthan's Kamalnayan Bajaj Institute of Engineering & Technology, Baramati",
+      "yearOfGraduation": 2019,
+      "cgpa": "7.19 / 10"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Infosys Insta Award",
+      "date": "September 2021",
+      "description": "Recognized for strong technical skills, independently completing complex tasks, and active team participation"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Infosys Global Agile Developer Certification",
+      "date": "September 2020"
+    },
+    {
+      "title": "Infosys Certified Front-End Web Developer-101",
+      "date": "September 2020"
+    },
+    {
+      "title": "Infosys Certified React Professional",
+      "date": "February 2020"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Prediction of Chronic Kidney Disease Using Machine Learning Algorithm",
+      "journal": "IJARCCE (International Journal of Advanced Research in Computer and Communication Engineering)",
+      "volume": "7",
+      "issue": "10",
+      "year": 2018,
+      "doi": "10.17148/IJARCCE.2018.71021"
+    }
+  ],
+  "currentlyExploring": [
+    {
+      "category": "Caching & Data Structures",
+      "technologies": "Redis (caching, pub/sub, session management)"
+    },
+    {
+      "category": "Search & Analytics",
+      "technologies": "Elasticsearch (full-text & vector search, log analytics, observability)"
+    },
+    {
+      "category": "Message Queuing",
+      "technologies": "RabbitMQ (message queuing, microservice decoupling, event-driven workflows)"
+    },
+    {
+      "category": "API Integration",
+      "technologies": "RapidAPI, Serper API (real-time search integration)"
+    },
+    {
+      "category": "AI & ML",
+      "technologies": "LangChain & RAG Pipelines"
+    },
+    {
+      "category": "Frontend Frameworks",
+      "technologies": "Next.js (SSR/SSG), Nx Monorepo (Angular fullstack workspace), Angular Universal (SSR)"
+    },
+    {
+      "category": "Backend Frameworks",
+      "technologies": "NestJS (Node.js backend for Angular fullstack)"
+    },
+    {
+      "category": "Progressive Web Apps",
+      "technologies": "Angular PWA, Standalone Components & Signals (Angular 17+)"
+    }
+  ]
+}

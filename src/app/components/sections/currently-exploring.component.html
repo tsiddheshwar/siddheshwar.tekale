@@ -1,0 +1,8 @@
+<section class="section">
+  <h2>Currently Exploring</h2>
+  <ul class="inline-tags">
+    @for (item of items(); track item.category) {
+      <li><strong>{{ item.category }}:</strong> {{ item.technologies }}</li>
+    }
+  </ul>
+</section>

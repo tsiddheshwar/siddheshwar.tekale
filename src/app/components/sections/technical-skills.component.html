@@ -1,0 +1,18 @@
+<section class="section">
+  <h2>Technical Skills</h2>
+  <div class="skills-grid">
+    @for (skillSection of sections(); track skillSection.section) {
+      <div class="skill-card">
+        <h3>{{ skillSection.section }}</h3>
+        <ul>
+          @for (item of skillSection.items; track item.label) {
+            <li>
+              <strong>{{ item.label }}:</strong>
+              <span>{{ item.content }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+  </div>
+</section>

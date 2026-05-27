@@ -1,10 +1,12 @@
 {
   "name": "siddheshwar.tekale",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "ng build",
+    "build": "ng build && npm run generate:cv-pdf",
+    "generate:cv-pdf": "node scripts/generate-resume-pdf.js cv",
+    "generate:resume-pdf": "node scripts/generate-resume-pdf.js resume",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -17,6 +19,9 @@
     "@angular/forms": "^21.2.0",
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "puppeteer": "^25.0.4",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },

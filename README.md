@@ -36,6 +36,62 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+### CV vs Resume mode
+
+The app supports two document modes:
+
+- Full CV (5-6 pages)
+- Short Resume (1-2 pages)
+
+Use the toggle buttons at the top of the page to switch between both views.
+
+Use the download buttons in the same control bar for one-click PDF generation:
+
+- Download CV PDF
+- Download Resume PDF
+
+You can also preselect a mode using a query string:
+
+- `http://localhost:4200/?mode=cv`
+- `http://localhost:4200/?mode=resume`
+
+### Generate PDFs
+
+Generate full CV PDF:
+
+```bash
+npm run generate:cv-pdf
+```
+
+Generate short resume PDF:
+
+```bash
+npm run generate:resume-pdf
+```
+
+### Configure what is important (no code changes)
+
+Short resume output is configurable from `public/assets/siddheshwar.tekale.json` via:
+
+```json
+"viewConfig": {
+	"resumeMode": {
+		"experienceCount": 3,
+		"highlightsPerExperience": 4,
+		"projectsCount": 3,
+		"impactPointsPerProject": 2,
+		"contributionPointsPerProject": 2,
+		"certificationsCount": 2,
+		"includeAwards": false,
+		"includePublications": false,
+		"includeCurrentlyExploring": false,
+		"includeProjectProblemSolution": false
+	}
+}
+```
+
+Update these values to control what appears in the 1-2 page resume mode.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:

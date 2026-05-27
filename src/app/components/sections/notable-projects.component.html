@@ -1,0 +1,50 @@
+<section class="section">
+  <h2>Notable Projects</h2>
+  @for (project of projects(); track project.id) {
+    <article class="entry no-break">
+      <h3>{{ project.title }}</h3>
+      <p><strong>Technologies:</strong> {{ project.technologies }}</p>
+      @if (project.client) {
+        <p><strong>Client:</strong> {{ project.client }}</p>
+      }
+      @if (project.organization) {
+        <p><strong>Organization:</strong> {{ project.organization }}</p>
+      }
+      @if (project.duration) {
+        <p><strong>Duration:</strong> {{ project.duration }}</p>
+      }
+      @if (project.problem) {
+        <p><strong>Problem:</strong> {{ project.problem }}</p>
+      }
+      @if (project.solution) {
+        <p><strong>Solution:</strong> {{ project.solution }}</p>
+      }
+      @if (project.description) {
+        <p><strong>Description:</strong> {{ project.description }}</p>
+      }
+      @if (project.impact?.length) {
+        <div>
+          <p><strong>Impact:</strong></p>
+          <ul>
+            @for (impactItem of project.impact!; track impactItem) {
+              <li>{{ impactItem }}</li>
+            }
+          </ul>
+        </div>
+      }
+      @if (project.contributions?.length) {
+        <div>
+          <p><strong>Contributions:</strong></p>
+          <ul>
+            @for (contributionItem of project.contributions!; track contributionItem) {
+              <li>{{ contributionItem }}</li>
+            }
+          </ul>
+        </div>
+      }
+      @if (project.contribution) {
+        <p><strong>Contribution:</strong> {{ project.contribution }}</p>
+      }
+    </article>
+  }
+</section>
